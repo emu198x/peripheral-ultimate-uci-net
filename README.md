@@ -83,8 +83,8 @@ No test here compares the crate with a real Ultimate.
 ## Known accuracy bugs
 
 Every Emu198x chip shares one issue tracker, in the
-[emulator's repository](https://github.com/emu198x/emu198x/issues?q=is%3Aissue%20is%3Aopen%20label%3Achip%3Aperipheral-ultimate-uci-net),
-where this crate's issues carry the `chip:peripheral-ultimate-uci-net` label.
+[emulator's repository](https://github.com/emu198x/emu198x/issues?q=is%3Aissue%20is%3Aopen%20label%3Achip%3Aultimate-uci-net),
+where this crate's issues carry the `chip:ultimate-uci-net` label.
 This list was last checked against it on 10 December 2026.
 
 No accuracy bugs are open against this crate.
